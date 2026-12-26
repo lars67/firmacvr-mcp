@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dk.firmacvr/cvr",
+  "title": "FirmaCVR - Danish company data",
+  "description": "Danish company data from CVR: owners, management, accounts, financial scores.",
+  "version": "1.0.0",
+  "websiteUrl": "https://firmacvr.dk/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://firmacvr.dk/api/mcp"
+    }
+  ]
+}
